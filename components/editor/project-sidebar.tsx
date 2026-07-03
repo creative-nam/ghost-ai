@@ -11,12 +11,12 @@ interface ProjectSidebarProps {
 export function ProjectSidebar({ isOpen }: ProjectSidebarProps) {
   return (
     <div
-      className={`fixed top-0 left-0 h-full w-64 bg-gray-900 border-r border-gray-700 transform transition-transform duration-300 ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
+      className={`fixed top-12 left-0 h-[calc(100%-3rem)] w-64 bg-gray-900 border-r border-gray-700 transform transition-transform duration-300 ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
       style={{ zIndex: 1000 }} // Ensure it floats above other content
     >
       <div className="flex items-center justify-between p-4 border-b border-gray-700">
         <h2 className="text-lg font-semibold text-white">Projects</h2>
-        <Button variant="ghost" size="icon">
+        <Button variant="ghost" size="icon" aria-label="Close sidebar">
           <X className="h-5 w-5" />
         </Button>
       </div>
